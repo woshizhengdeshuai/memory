@@ -1,0 +1,259 @@
+{
+  "summary": [
+    {
+      "method": "fifo",
+      "avg_recall": 0.6111,
+      "avg_rouge_l_f1": 0.3483,
+      "avg_compression_ratio": 0.4376,
+      "avg_latency_ms": 0.0023
+    },
+    {
+      "method": "category",
+      "avg_recall": 0.5278,
+      "avg_rouge_l_f1": 0.5348,
+      "avg_compression_ratio": 0.5254,
+      "avg_latency_ms": 0.1027
+    },
+    {
+      "method": "emotion_only",
+      "avg_recall": 0.7778,
+      "avg_rouge_l_f1": 0.5895,
+      "avg_compression_ratio": 0.7538,
+      "avg_latency_ms": 12.4803
+    },
+    {
+      "method": "proposed_formula",
+      "avg_recall": 0.9167,
+      "avg_rouge_l_f1": 0.6268,
+      "avg_compression_ratio": 0.6931,
+      "avg_latency_ms": 11.8656
+    }
+  ],
+  "samples": [
+    {
+      "sample": "health_and_task",
+      "method": "fifo",
+      "context": "请提醒我下周三交论文初稿。 我最近压力很大，经常失眠。 好呀。",
+      "kept_count": 3,
+      "recall": 0.6667,
+      "rouge_l_f1": 0.3673,
+      "compression_ratio": 0.4915,
+      "latency_ms": 0.0027
+    },
+    {
+      "sample": "health_and_task",
+      "method": "category",
+      "context": "我对花生过敏，吃了会休克。 我最近压力很大，经常失眠。",
+      "kept_count": 2,
+      "recall": 0.3333,
+      "rouge_l_f1": 0.3043,
+      "compression_ratio": 0.4407,
+      "latency_ms": 0.1344
+    },
+    {
+      "sample": "health_and_task",
+      "method": "emotion_only",
+      "context": "我对花生过敏，吃了会休克。 哈哈我们晚点看电影。 请提醒我下周三交论文初稿。 我最近压力很大，经常失眠。",
+      "kept_count": 4,
+      "recall": 1.0,
+      "rouge_l_f1": 0.4348,
+      "compression_ratio": 0.8305,
+      "latency_ms": 14.4143
+    },
+    {
+      "sample": "health_and_task",
+      "method": "proposed_formula",
+      "context": "我最近压力很大，经常失眠。 我对花生过敏，吃了会休克。 请提醒我下周三交论文初稿。",
+      "kept_count": 3,
+      "recall": 1.0,
+      "rouge_l_f1": 0.5085,
+      "compression_ratio": 0.661,
+      "latency_ms": 11.9714,
+      "score_breakdowns": [
+        {
+          "category_weight": 3.0,
+          "turn_factor": 1.7925,
+          "length_factor": 2.5649,
+          "sentiment_factor": 0.93,
+          "raw_emotion_score": 0.93,
+          "alpha": 0.5,
+          "min_sentiment_factor": 0.2,
+          "threshold": 2.4,
+          "importance_score": 12.8274
+        },
+        {
+          "category_weight": 3.0,
+          "turn_factor": 1.5,
+          "length_factor": 2.5649,
+          "sentiment_factor": 0.79,
+          "raw_emotion_score": 0.79,
+          "alpha": 0.5,
+          "min_sentiment_factor": 0.2,
+          "threshold": 2.4,
+          "importance_score": 9.1184
+        },
+        {
+          "category_weight": 2.0,
+          "turn_factor": 1.5,
+          "length_factor": 2.5649,
+          "sentiment_factor": 0.67,
+          "raw_emotion_score": 0.67,
+          "alpha": 0.5,
+          "min_sentiment_factor": 0.2,
+          "threshold": 2.4,
+          "importance_score": 5.1555
+        }
+      ]
+    },
+    {
+      "sample": "contact_and_schedule",
+      "method": "fifo",
+      "context": "请记住我明天上午10点去医院复查胃病。 最近有点焦虑。 嗯嗯。",
+      "kept_count": 3,
+      "recall": 0.6667,
+      "rouge_l_f1": 0.411,
+      "compression_ratio": 0.4462,
+      "latency_ms": 0.0023
+    },
+    {
+      "sample": "contact_and_schedule",
+      "method": "category",
+      "context": "我换了新邮箱alex.research@uni.edu。 请记住我明天上午10点去医院复查胃病。",
+      "kept_count": 2,
+      "recall": 1.0,
+      "rouge_l_f1": 0.8791,
+      "compression_ratio": 0.7231,
+      "latency_ms": 0.0801
+    },
+    {
+      "sample": "contact_and_schedule",
+      "method": "emotion_only",
+      "context": "我换了新邮箱alex.research@uni.edu。",
+      "kept_count": 1,
+      "recall": 0.3333,
+      "rouge_l_f1": 0.7222,
+      "compression_ratio": 0.4308,
+      "latency_ms": 8.4464
+    },
+    {
+      "sample": "contact_and_schedule",
+      "method": "proposed_formula",
+      "context": "我换了新邮箱alex.research@uni.edu。 请记住我明天上午10点去医院复查胃病。 最近有点焦虑。",
+      "kept_count": 3,
+      "recall": 1.0,
+      "rouge_l_f1": 0.8163,
+      "compression_ratio": 0.8308,
+      "latency_ms": 7.9384,
+      "score_breakdowns": [
+        {
+          "category_weight": 3.0,
+          "turn_factor": 1.5,
+          "length_factor": 3.3322,
+          "sentiment_factor": 0.75,
+          "raw_emotion_score": 0.75,
+          "alpha": 0.5,
+          "min_sentiment_factor": 0.2,
+          "threshold": 2.4,
+          "importance_score": 11.2462
+        },
+        {
+          "category_weight": 3.0,
+          "turn_factor": 1.7925,
+          "length_factor": 2.9444,
+          "sentiment_factor": 0.38,
+          "raw_emotion_score": 0.38,
+          "alpha": 0.5,
+          "min_sentiment_factor": 0.2,
+          "threshold": 2.4,
+          "importance_score": 6.0168
+        },
+        {
+          "category_weight": 3.0,
+          "turn_factor": 2.0,
+          "length_factor": 1.9459,
+          "sentiment_factor": 0.35,
+          "raw_emotion_score": 0.35,
+          "alpha": 0.5,
+          "min_sentiment_factor": 0.2,
+          "threshold": 2.4,
+          "importance_score": 4.0864
+        }
+      ]
+    },
+    {
+      "sample": "project_and_preference",
+      "method": "fifo",
+      "context": "请提醒我周五前整理论文图表。 有点焦虑但还能推进。 天气有点热。",
+      "kept_count": 3,
+      "recall": 0.5,
+      "rouge_l_f1": 0.2667,
+      "compression_ratio": 0.375,
+      "latency_ms": 0.0019
+    },
+    {
+      "sample": "project_and_preference",
+      "method": "category",
+      "context": "有点焦虑但还能推进。 这周必须完成 Agent 记忆系统的实验部分。",
+      "kept_count": 2,
+      "recall": 0.25,
+      "rouge_l_f1": 0.4211,
+      "compression_ratio": 0.4125,
+      "latency_ms": 0.0936
+    },
+    {
+      "sample": "project_and_preference",
+      "method": "emotion_only",
+      "context": "我喜欢用 Python 做原型验证。 昨天追了一部电影。 这周必须完成 Agent 记忆系统的实验部分。 请提醒我周五前整理论文图表。 有点焦虑但还能推进。 天气有点热。",
+      "kept_count": 6,
+      "recall": 1.0,
+      "rouge_l_f1": 0.6116,
+      "compression_ratio": 1.0,
+      "latency_ms": 14.5801
+    },
+    {
+      "sample": "project_and_preference",
+      "method": "proposed_formula",
+      "context": "这周必须完成 Agent 记忆系统的实验部分。 有点焦虑但还能推进。 请提醒我周五前整理论文图表。",
+      "kept_count": 3,
+      "recall": 0.75,
+      "rouge_l_f1": 0.5556,
+      "compression_ratio": 0.5875,
+      "latency_ms": 15.6869,
+      "score_breakdowns": [
+        {
+          "category_weight": 2.0,
+          "turn_factor": 1.5,
+          "length_factor": 3.1355,
+          "sentiment_factor": 0.93,
+          "raw_emotion_score": 0.93,
+          "alpha": 0.5,
+          "min_sentiment_factor": 0.2,
+          "threshold": 2.4,
+          "importance_score": 8.748
+        },
+        {
+          "category_weight": 3.0,
+          "turn_factor": 1.5,
+          "length_factor": 2.3026,
+          "sentiment_factor": 0.82,
+          "raw_emotion_score": 0.82,
+          "alpha": 0.5,
+          "min_sentiment_factor": 0.2,
+          "threshold": 2.4,
+          "importance_score": 8.4965
+        },
+        {
+          "category_weight": 2.0,
+          "turn_factor": 1.7925,
+          "length_factor": 2.6391,
+          "sentiment_factor": 0.76,
+          "raw_emotion_score": 0.76,
+          "alpha": 0.5,
+          "min_sentiment_factor": 0.2,
+          "threshold": 2.4,
+          "importance_score": 7.1903
+        }
+      ]
+    }
+  ]
+}

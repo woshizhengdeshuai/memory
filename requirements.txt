@@ -1,0 +1,9 @@
+gradio>=4.0.0
+snownlp>=0.12.3
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
+langgraph>=0.2.0
+langchain>=1.0.0
+langchain-openai>=0.3.0
+langchain-mcp-adapters>=0.1.0

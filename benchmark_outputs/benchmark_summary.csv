@@ -1,0 +1,5 @@
+﻿method,avg_recall,avg_rouge_l_f1,avg_compression_ratio,avg_latency_ms
+fifo,0.6111,0.3483,0.4376,0.0023
+category,0.5278,0.5348,0.5254,0.1027
+emotion_only,0.7778,0.5895,0.7538,12.4803
+proposed_formula,0.9167,0.6268,0.6931,11.8656
